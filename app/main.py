@@ -39,6 +39,8 @@ from app.middleware.etag import ETagMiddleware
 from app.services.health_report import build_readiness_report
 from app.utils.correlation_ctx import get_or_generate_correlation_id
 
+import utils.transport
+import utils.session
 configure_logging()
 validate_critical_settings(settings)
 install_signal_handlers()
